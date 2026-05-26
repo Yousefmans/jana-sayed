@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إلى حبيبتي ❤️</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- موسيقى هادئة (اختيارية) -->
+    <audio id="bgMusic" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- تأثير الورد المتساقط -->
+    <div class="petals-container" id="petals"></div>
+
+    <!-- المشهد الأول: الافتتاحية -->
+    <section id="scene-1" class="scene active">
+        <h1 class="glow-text animate__animated animate__zoomIn">Welcome Ya Ro7y ❤️</h1>
+    </section>
+
+    <!-- المشهد الثاني: الرسائل -->
+    <section id="scene-2" class="scene">
+        <div class="message-box">
+            <p class="typewriter" id="msg1">وحشتيني أوي أوي أوي</p>
+            <p class="typewriter hidden" id="msg2">أوعي تفكري إننا نسيب بعض تاني</p>
+            <p class="typewriter hidden" id="msg3">إنتِ أجمل حاجة حصلتلي</p>
+            <button class="btn-primary hidden" id="btn-next-2">كملي يا قمري 🌹</button>
+        </div>
+    </section>
+
+    <!-- المشهد الثالث: الورد -->
+    <section id="scene-3" class="scene">
+        <h2 class="section-title">اختاري الهدية اللي شبهك ❤️</h2>
+        <div class="card-grid">
+            <div class="card" onclick="selectItem('flower', 'ورد أحمر 🌹')">
+                <img src="https://cdn.pixabay.com/photo/2018/01/19/16/14/flower-3092715_640.jpg" alt="Red Rose">
+                <span>ورد أحمر 🌹</span>
+            </div>
+            <div class="card" onclick="selectItem('flower', 'ورد أبيض 🤍')">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.3MR06AT1Vwp7umwG9lcymQHaFZ?cb=thfc1falcon&rs=1&pid=ImgDetMain&o=7&rm=3" alt="White Rose">
+                <span>ورد أبيض 🤍</span>
+            </div>
+            <div class="card" onclick="selectItem('flower', 'ورد أصفر 💛')">
+                <img src="https://www.ramstarab.com/wp-content/uploads/2021/03/DNbSqNttZMtbR5lTgqjGKEzvQTQGqI9mCwK9KcSY.jpeg" alt="Yellow Rose">
+                <span>ورد أصفر 💛</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- المشهد الرابع: الشيكولاتة -->
+    <section id="scene-4" class="scene">
+        <h2 class="section-title">وأكيد الشيكولاتة مهمة 😋</h2>
+        <div class="card-grid">
+            <div class="card" onclick="selectItem('chocolate', 'شيكولاتة بيضاء')">
+                <img src="https://images.unsplash.com/photo-1548907040-4baa42d10919?q=80&w=500" alt="White Choco">
+                <span>شيكولاتة بيضاء</span>
+            </div>
+            <div class="card" onclick="selectItem('chocolate', 'شيكولاتة سوداء')">
+                <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?q=80&w=500" alt="Dark Choco">
+                <span>شيكولاتة سوداء</span>
+            </div>
+            <div class="card" onclick="selectItem('chocolate', 'شيكولاتة بالبندق')">
+                <img src="https://images.unsplash.com/photo-1511381939415-e44015466834?q=80&w=500" alt="Hazelnut Choco">
+                <span>شيكولاتة بالبندق</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- المشهد الخامس: السؤال النهائي -->
+    <section id="scene-5" class="scene">
+        <h2 class="section-title">تتوقعي بحبك قد إيه؟ ❤️</h2>
+        <div class="options">
+            <button class="btn-option" onclick="wrongAnswer()">شوية 🤏</button>
+            <button class="btn-option" onclick="wrongAnswer()">كتير 😍</button>
+            <button class="btn-option" id="correct-btn" onclick="rightAnswer()">أكتر من الدنيا ومن نفسي ❤️</button>
+        </div>
+    </section>
+
+    <!-- المشهد النهائي: الاحتفال -->
+    <section id="scene-final" class="scene">
+        <div class="final-content animate__animated animate__fadeIn">
+            <h1 class="glow-text">بحبك أكتر حاجة في الدنيا.. وأغلى من نفسي ❤️</h1>
+            <button class="btn-primary" onclick="showLove()">اضغطي هنا لو بتحبيني 😳</button>
+        </div>
+    </section>
+
+    <!-- القلب النابض -->
+    <section id="scene-heart" class="scene">
+        <div class="heart-container">
+            <i class="fas fa-heart beating-heart"></i>
+            <h2 class="glow-text">دي حياتي من غيرك 🖤</h2>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
